@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "2.3.0",
+  "version": "2.4.0",
   "baseVersion": "1.6.9g",
-  "build": 20300,
+  "build": 20400,
   "minimumSupportedBuild": 20300,
   "releasedAt": "2026-11-20",
-  "title": "Iron Man 3 REBUILT 2.3.0",
+  "title": "Iron Man 3 REBUILT 2.4.0",
   "summary": "New armors, restored content, offline features, 64-bit support and improvements to Iron Man 3.",
   "changelog": [
      "— REBUILT 2.3.0 —",
